@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="jquery, bootstrap, form">
+    <meta name="author" content="Derik Lima, Thiago Miguel">
+    <title>Form</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/form.css">
+  </head>
+  <body>
+    <div class="centered-container">
+      
+      <div class="table-card">
+        <h4>Pessoas cadastradas:</h4>
+        <table class="table table-dark table-bordered w-100">
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>E-mail</th>
+              <th>Idade</th>
+              <th>Celular</th>
+              <th>CPF</th>
+              <th>Cidade</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tabelaPessoas"></tbody>
+        </table>
+      </div>
+      
+      <div class="form-card">
+        <h2 style="text-align: center;">Cadastro</h2>
+        <form id="formPessoa" class="mb-4">
+          <div class="mb-3">
+            <label for="nome" class="form-label">Nome</label>
+            <input type="text" class="form-control" id="nome" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">E-mail</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="idade" class="form-label">Idade</label>
+            <input type="text" class="form-control" id="idade" maxlength="3" required>
+          </div>
+          <div class="mb-3">
+            <label for="celular" class="form-label">Número de Celular</label>
+            <input type="text" class="form-control" id="celular" pattern="\d{11}" maxlength="11"  required>
+          </div>
+          <div class="mb-3">
+            <label for="cpf" class="form-label">Número de CPF</label>
+            <input type="text" class="form-control" id="cpf" pattern="\d{11}" maxlength="11" required>
+          </div>
+          <div class="mb-3">
+            <label for="cidade" class="form-label">Cidade</label>
+            <input type="text" class="form-control" id="cidade" required>
+          </div>
+          <div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="jquery/jquery-3.7.1.slim.min.js"></script>
+    <script src="jquery/bootstrap.bundle.min.js"></script>
+    <script src="jquery/formulario.js"></script>
+  </body>
+</html>
